@@ -1,20 +1,8 @@
-# PadPulse Lesson Examples & Schema
+# PadPulse Custom Lessons & Schema
 
-Official example lessons, custom lesson pack, JSON schema reference, and validator for **[PadPulse](https://padpulsestudio.com/)** — a native macOS finger-drumming & rhythm practice studio built for the Akai MPD218 and any 4×4 MIDI pad controller.
+Custom lesson pack, JSON schema reference, and validator for **[PadPulse](https://padpulsestudio.com/)** — a native macOS finger-drumming & rhythm practice studio built for the Akai MPD218 and any 4×4 MIDI pad controller.
 
-## Included Lessons (31 Total)
-
-### Starter Example Grooves (5)
-
-| File | Title | Difficulty | BPM | Focus |
-| :--- | :--- | :--- | :---: | :--- |
-| [`lessons/01_first_pulse.json`](lessons/01_first_pulse.json) | First Pulse | Beginner | 86 | Lock into the pocket with Kick and Snare |
-| [`lessons/07_lo_fi_chillhop.json`](lessons/07_lo_fi_chillhop.json) | Lo-Fi Chillhop | Beginner | 78 | Laid-back dusty groove with warm shaker texture |
-| [`lessons/03_classic_boom_bap.json`](lessons/03_classic_boom_bap.json) | Classic Boom Bap | Intermediate | 92 | 90s hip-hop groove with open/closed hat choke |
-| [`lessons/04_syncopated_funk.json`](lessons/04_syncopated_funk.json) | Syncopated Funk | Intermediate | 100 | Crisp rimshot accents and 16th-note kick bounce |
-| [`lessons/06_trap_hihat_rolls.json`](lessons/06_trap_hihat_rolls.json) | Trap Hi-Hat Rolls | Challenge | 128 | Fast 16th hat flurries over heavy 808 drops & claps |
-
-### Custom Song & Groove Pack (26)
+## Included Custom Lessons (26)
 
 | File | Title | Difficulty | BPM | Focus |
 | :--- | :--- | :--- | :---: | :--- |
