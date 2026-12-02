@@ -1,0 +1,93 @@
+{
+  "id": "04_syncopated_funk",
+  "title": "Syncopated Funk",
+  "subtitle": "Crisp rimshot accents and 16th-note kick bounce",
+  "difficulty": "Intermediate",
+  "difficultyRank": 2,
+  "bpm": 100,
+  "beatsPerBar": 4,
+  "totalBars": 8,
+  "lanes": [3, 2, 5, 1, 0],
+  "patterns": [
+    {
+      "startBar": 0,
+      "patternBars": 2,
+      "repeatBars": 4,
+      "notes": [
+        { "beat": 0.0,  "pad": 0, "velocity": 0.95, "accent": true },
+        { "beat": 0.0,  "pad": 2, "velocity": 0.85 },
+        { "beat": 0.5,  "pad": 2, "velocity": 0.72 },
+        { "beat": 0.75, "pad": 5, "velocity": 0.65 },
+        { "beat": 1.0,  "pad": 1, "velocity": 0.95, "accent": true },
+        { "beat": 1.0,  "pad": 2, "velocity": 0.80 },
+        { "beat": 1.5,  "pad": 2, "velocity": 0.75 },
+        { "beat": 1.75, "pad": 0, "velocity": 0.84 },
+        { "beat": 2.0,  "pad": 2, "velocity": 0.82 },
+        { "beat": 2.25, "pad": 5, "velocity": 0.70 },
+        { "beat": 2.5,  "pad": 0, "velocity": 0.90 },
+        { "beat": 2.5,  "pad": 2, "velocity": 0.76 },
+        { "beat": 3.0,  "pad": 1, "velocity": 0.95, "accent": true },
+        { "beat": 3.0,  "pad": 2, "velocity": 0.80 },
+        { "beat": 3.5,  "pad": 3, "velocity": 0.85 },
+
+        { "beat": 4.0,  "pad": 0, "velocity": 0.95, "accent": true },
+        { "beat": 4.0,  "pad": 2, "velocity": 0.85 },
+        { "beat": 4.5,  "pad": 0, "velocity": 0.80 },
+        { "beat": 4.5,  "pad": 2, "velocity": 0.74 },
+        { "beat": 5.0,  "pad": 1, "velocity": 0.95, "accent": true },
+        { "beat": 5.5,  "pad": 5, "velocity": 0.78 },
+        { "beat": 6.0,  "pad": 0, "velocity": 0.90 },
+        { "beat": 6.0,  "pad": 2, "velocity": 0.80 },
+        { "beat": 6.5,  "pad": 2, "velocity": 0.75 },
+        { "beat": 6.75, "pad": 0, "velocity": 0.82 },
+        { "beat": 7.0,  "pad": 1, "velocity": 0.95, "accent": true },
+        { "beat": 7.25, "pad": 5, "velocity": 0.72 },
+        { "beat": 7.5,  "pad": 3, "velocity": 0.88 }
+      ]
+    }
+  ],
+  "backingPatterns": [
+    {
+      "startBar": 0,
+      "patternBars": 4,
+      "repeatBars": 2,
+      "events": [
+        { "beat": 0.0,  "duration": 0.5, "instrument": "bass",  "midiNote": 40, "velocity": 0.85 },
+        { "beat": 0.75, "duration": 0.25,"instrument": "bass",  "midiNote": 40, "velocity": 0.72 },
+        { "beat": 1.75, "duration": 0.4, "instrument": "bass",  "midiNote": 43, "velocity": 0.78 },
+        { "beat": 2.5,  "duration": 0.4, "instrument": "bass",  "midiNote": 45, "velocity": 0.82 },
+        { "beat": 3.5,  "duration": 0.4, "instrument": "bass",  "midiNote": 47, "velocity": 0.80 },
+        { "beat": 0.0,  "duration": 0.3, "instrument": "pluck", "notes": [56, 62, 66, 71], "velocity": 0.70 },
+        { "beat": 0.75, "duration": 0.25,"instrument": "pluck", "notes": [56, 62, 66, 71], "velocity": 0.60 },
+        { "beat": 2.25, "duration": 0.25,"instrument": "pluck", "notes": [56, 62, 66, 71], "velocity": 0.65 },
+        { "beat": 3.5,  "duration": 0.35,"instrument": "pluck", "notes": [56, 62, 66, 71], "velocity": 0.72 },
+
+        { "beat": 4.0,  "duration": 0.4, "instrument": "bass",  "midiNote": 40, "velocity": 0.85 },
+        { "beat": 4.5,  "duration": 0.4, "instrument": "bass",  "midiNote": 52, "velocity": 0.74 },
+        { "beat": 6.0,  "duration": 0.5, "instrument": "bass",  "midiNote": 40, "velocity": 0.84 },
+        { "beat": 6.75, "duration": 0.3, "instrument": "bass",  "midiNote": 43, "velocity": 0.78 },
+        { "beat": 7.5,  "duration": 0.4, "instrument": "bass",  "midiNote": 38, "velocity": 0.80 },
+        { "beat": 4.0,  "duration": 0.3, "instrument": "pluck", "notes": [56, 62, 66, 71], "velocity": 0.70 },
+        { "beat": 5.5,  "duration": 0.25,"instrument": "pluck", "notes": [56, 62, 66, 71], "velocity": 0.62 },
+        { "beat": 7.25, "duration": 0.3, "instrument": "pluck", "notes": [56, 62, 66, 71], "velocity": 0.68 },
+
+        { "beat": 8.0,  "duration": 0.5, "instrument": "bass",  "midiNote": 33, "velocity": 0.85 },
+        { "beat": 9.75, "duration": 0.4, "instrument": "bass",  "midiNote": 36, "velocity": 0.78 },
+        { "beat": 10.5, "duration": 0.4, "instrument": "bass",  "midiNote": 38, "velocity": 0.82 },
+        { "beat": 11.5, "duration": 0.4, "instrument": "bass",  "midiNote": 40, "velocity": 0.80 },
+        { "beat": 8.0,  "duration": 0.35,"instrument": "pluck", "notes": [55, 61, 64, 71], "velocity": 0.72 },
+        { "beat": 9.5,  "duration": 0.25,"instrument": "pluck", "notes": [55, 61, 64, 71], "velocity": 0.62 },
+        { "beat": 10.5, "duration": 0.35,"instrument": "pluck", "notes": [55, 61, 64, 71], "velocity": 0.68 },
+
+        { "beat": 12.0, "duration": 0.4, "instrument": "bass",  "midiNote": 35, "velocity": 0.85 },
+        { "beat": 12.5, "duration": 0.4, "instrument": "bass",  "midiNote": 47, "velocity": 0.74 },
+        { "beat": 14.0, "duration": 0.5, "instrument": "bass",  "midiNote": 38, "velocity": 0.84 },
+        { "beat": 14.75,"duration": 0.3, "instrument": "bass",  "midiNote": 38, "velocity": 0.78 },
+        { "beat": 15.5, "duration": 0.4, "instrument": "bass",  "midiNote": 39, "velocity": 0.82 },
+        { "beat": 12.0, "duration": 0.35,"instrument": "pluck", "notes": [57, 63, 66, 71], "velocity": 0.72 },
+        { "beat": 13.5, "duration": 0.25,"instrument": "pluck", "notes": [57, 63, 66, 71], "velocity": 0.64 },
+        { "beat": 15.5, "duration": 0.4, "instrument": "pluck", "notes": [57, 63, 66, 71], "velocity": 0.76 }
+      ]
+    }
+  ]
+}
