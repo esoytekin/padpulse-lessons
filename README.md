@@ -1,18 +1,49 @@
 # PadPulse Lesson Examples & Schema
 
-Official example lessons, JSON schema reference, and validator for **[PadPulse](https://padpulse.emrah-solenoid.workers.dev/)** — a native macOS finger-drumming & rhythm practice studio built for the Akai MPD218 and any 4×4 MIDI pad controller.
+Official example lessons, custom lesson pack, JSON schema reference, and validator for **[PadPulse](https://padpulsestudio.com/)** — a native macOS finger-drumming & rhythm practice studio built for the Akai MPD218 and any 4×4 MIDI pad controller.
 
-## Included Example Lessons
+## Included Lessons (31 Total)
 
-These 5 original, royalty-free grooves cover all three difficulty tiers and demonstrate repeating patterns, fills, hat chokes, and multi-instrument backing tracks:
+### Starter Example Grooves (5)
 
 | File | Title | Difficulty | BPM | Focus |
 | :--- | :--- | :--- | :---: | :--- |
-| [`lessons/01_first_pulse.json`](lessons/01_first_pulse.json) | First Pulse | Beginner | 86 | Kick & Snare pocket fundamentals |
-| [`lessons/07_lo_fi_chillhop.json`](lessons/07_lo_fi_chillhop.json) | Lo-Fi Chillhop | Beginner | 82 | Laid-back beat with warm Rhodes chords |
-| [`lessons/03_classic_boom_bap.json`](lessons/03_classic_boom_bap.json) | Classic Boom Bap | Intermediate | 92 | Syncopated 90s hip-hop groove |
-| [`lessons/04_syncopated_funk.json`](lessons/04_syncopated_funk.json) | Syncopated Funk | Intermediate | 104 | Ghost notes, open/closed hat chokes, clavinet |
-| [`lessons/06_trap_hihat_rolls.json`](lessons/06_trap_hihat_rolls.json) | Trap Hi-Hat Rolls | Challenge | 138 | Fast 16th/32nd hat rolls & 808 sub drops |
+| [`lessons/01_first_pulse.json`](lessons/01_first_pulse.json) | First Pulse | Beginner | 86 | Lock into the pocket with Kick and Snare |
+| [`lessons/07_lo_fi_chillhop.json`](lessons/07_lo_fi_chillhop.json) | Lo-Fi Chillhop | Beginner | 78 | Laid-back dusty groove with warm shaker texture |
+| [`lessons/03_classic_boom_bap.json`](lessons/03_classic_boom_bap.json) | Classic Boom Bap | Intermediate | 92 | 90s hip-hop groove with open/closed hat choke |
+| [`lessons/04_syncopated_funk.json`](lessons/04_syncopated_funk.json) | Syncopated Funk | Intermediate | 100 | Crisp rimshot accents and 16th-note kick bounce |
+| [`lessons/06_trap_hihat_rolls.json`](lessons/06_trap_hihat_rolls.json) | Trap Hi-Hat Rolls | Challenge | 128 | Fast 16th hat flurries over heavy 808 drops & claps |
+
+### Custom Song & Groove Pack (26)
+
+| File | Title | Difficulty | BPM | Focus |
+| :--- | :--- | :--- | :---: | :--- |
+| [`lessons/41_final_countdown.json`](lessons/41_final_countdown.json) | The Final Countdown | Challenge | 118 | 80s arena rock anthem: intro tom fill, main riff & chorus |
+| [`lessons/42_smells_like_teen_spirit.json`](lessons/42_smells_like_teen_spirit.json) | Smells Like Teen Spirit | Intermediate | 116 | Iconic grunge intro fill, quiet verse & explosive chorus |
+| [`lessons/43_smooth_criminal.json`](lessons/43_smooth_criminal.json) | Smooth Criminal | Challenge | 116 | Iconic 80s pop-funk bassline, crisp hats & Chorus 1 |
+| [`lessons/44_in_the_air_tonight.json`](lessons/44_in_the_air_tonight.json) | In the Air Tonight | Intermediate | 96 | Iconic Phil Collins tom fill & climax rock groove |
+| [`lessons/45_back_in_black.json`](lessons/45_back_in_black.json) | Back In Black | Intermediate | 95 | Tight AC/DC rock pocket, backbeat & Beat-1 crashes |
+| [`lessons/46_livin_on_a_prayer.json`](lessons/46_livin_on_a_prayer.json) | Livin' on a Prayer | Intermediate | 123 | Arena rock groove with driving chorus tom fills |
+| [`lessons/47_californication.json`](lessons/47_californication.json) | Californication | Intermediate | 96 | RHCP syncopated snare-kick pocket & ride chorus |
+| [`lessons/48_basket_case.json`](lessons/48_basket_case.json) | Basket Case | Challenge | 168 | Fast 168 BPM punk beat with explosive tom bursts |
+| [`lessons/49_everlong.json`](lessons/49_everlong.json) | Everlong | Challenge | 150 | Driving 150 BPM alt-rock snare & crash endurance |
+| [`lessons/50_enter_sandman.json`](lessons/50_enter_sandman.json) | Enter Sandman | Intermediate | 123 | Heavy Metallica intro tom build-up & main riff |
+| [`lessons/51_good_times_bad_times.json`](lessons/51_good_times_bad_times.json) | Good Times Bad Times | Challenge | 91 | Bonham kick triplets, cowbell & classic tom fills |
+| [`lessons/52_rock_and_roll.json`](lessons/52_rock_and_roll.json) | Rock and Roll | Challenge | 160 | Classic 160 BPM Led Zeppelin intro & rock drive |
+| [`lessons/53_sweet_child_o_mine.json`](lessons/53_sweet_child_o_mine.json) | Sweet Child O' Mine | Intermediate | 128 | Classic 80s rock groove, pickups & crash accents |
+| [`lessons/54_tom_sawyer.json`](lessons/54_tom_sawyer.json) | Tom Sawyer | Challenge | 88 | Rush prog-rock groove & Neil Peart 55-tom break |
+| [`lessons/55_highway_star.json`](lessons/55_highway_star.json) | Highway Star | Challenge | 174 | 174 BPM Deep Purple speed run & rapid tom fills |
+| [`lessons/56_smoke_on_the_water.json`](lessons/56_smoke_on_the_water.json) | Smoke On The Water | Intermediate | 120 | Iconic riff entrance & classic rock tom fills |
+| [`lessons/57_billie_jean.json`](lessons/57_billie_jean.json) | Billie Jean | Intermediate | 117 | Iconic MJ 80s drum pocket, crisp hats & chorus fill |
+| [`lessons/58_beat_it.json`](lessons/58_beat_it.json) | Beat It | Intermediate | 139 | Driving 139 BPM pop-rock groove & signature guitar riff |
+| [`lessons/59_thriller.json`](lessons/59_thriller.json) | Thriller | Intermediate | 120 | Funky synth-bass groove with cowbell, hats & claps |
+| [`lessons/60_bad.json`](lessons/60_bad.json) | Bad | Intermediate | 114 | Punchy 114 BPM synth-funk beat with rimshot & shaker |
+| [`lessons/62_rock_with_you.json`](lessons/62_rock_with_you.json) | Rock with You | Beginner | 114 | Silky disco-pop pocket with classic fill transitions |
+| [`lessons/63_dont_stop_til_you_get_enough.json`](lessons/63_dont_stop_til_you_get_enough.json) | Don't Stop 'Til Enough | Challenge | 120 | High-energy disco-funk groove with 16th shaker & hats |
+| [`lessons/64_guns_n_roses_welcome_to_the_jungle.json`](lessons/64_guns_n_roses_welcome_to_the_jungle.json) | Guns N Roses Welcome To The Jungle | Challenge | 105 | Imported MIDI groove (105 BPM, 96 bars) |
+| [`lessons/65_finally_free_outro.json`](lessons/65_finally_free_outro.json) | Finally Free (Outro) | Challenge | 80 | Dream Theater Mike Portnoy outro groove & 43-tom solo |
+| [`lessons/65_nights_like_these.json`](lessons/65_nights_like_these.json) | Nights Like These | Challenge | 110 | Imported MIDI groove (110 BPM, 46 bars) |
+| [`lessons/66_michael_jackson_black_or_white.json`](lessons/66_michael_jackson_black_or_white.json) | Michael Jackson Black Or White | Challenge | 120 | Imported MIDI groove (120 BPM, 48 bars) |
 
 ---
 

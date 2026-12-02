@@ -1,0 +1,9859 @@
+{
+  "id": "42_smells_like_teen_spirit",
+  "title": "Smells Like Teen Spirit",
+  "subtitle": "Iconic grunge intro fill, quiet verse & explosive chorus",
+  "difficulty": "Intermediate",
+  "difficultyRank": 2,
+  "bpm": 116,
+  "beatsPerBar": 4,
+  "totalBars": 49,
+  "lanes": [
+    9,
+    3,
+    2,
+    1,
+    0
+  ],
+  "notes": [
+    {
+      "beat": 12.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 12.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 12.25,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 12.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 12.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 13.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 13.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 13.25,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 13.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 13.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 14.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 14.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 14.25,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 14.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 14.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 15.0,
+      "pad": 1,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 15.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 16.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 16.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 16.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 17.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 17.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 17.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 17.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 18.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 18.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 18.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 18.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 19.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 19.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 19.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 20.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 20.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 20.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 21.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 21.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 21.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 21.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 22.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 22.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 22.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 22.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 23.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 23.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 23.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 24.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 24.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 24.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 25.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 25.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 25.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 25.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 26.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 26.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 26.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 26.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 27.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 27.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 27.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 28.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 28.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 28.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 29.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 29.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 29.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 29.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 30.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 30.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 30.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 30.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 31.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 31.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 31.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 32.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 32.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 32.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 33.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 33.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 33.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 33.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 34.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 34.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 34.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 34.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 35.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 35.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 35.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 36.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 36.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 36.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 37.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 37.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 37.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 37.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 38.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 38.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 38.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 38.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 39.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 39.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 39.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 40.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 40.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 40.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 41.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 41.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 41.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 41.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 42.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 42.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 42.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 42.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 43.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 43.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 43.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 44.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 44.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 44.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 45.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 45.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 45.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 45.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 46.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 46.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 46.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 46.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 47.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 47.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 47.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 47.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 48.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 48.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 48.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 49.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 49.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 50.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 50.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 50.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 51.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 51.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 52.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 52.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 52.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 53.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 53.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 54.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 54.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 54.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 55.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 55.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 56.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 56.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 56.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 57.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 57.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 58.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 58.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 58.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 59.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 59.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 60.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 60.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 60.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 61.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 61.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 62.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 62.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 62.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 63.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 63.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 64.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 64.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 64.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 65.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 65.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 66.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 66.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 66.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 67.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 67.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 68.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 68.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 68.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 69.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 69.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 70.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 70.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 70.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 71.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 71.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 72.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 72.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 72.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 73.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 73.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 74.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 74.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 74.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 75.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 75.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 76.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 76.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 76.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 77.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 77.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 78.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 78.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 78.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 79.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 79.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 80.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 80.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 80.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 81.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 81.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 82.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 82.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 82.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 83.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 83.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 84.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 84.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 84.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 85.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 85.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 86.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 86.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 86.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 87.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 87.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 88.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 88.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 88.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 89.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 89.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 90.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 90.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 90.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 91.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 91.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 92.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 92.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 92.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 93.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 93.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 94.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 94.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 94.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 95.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 95.0,
+      "pad": 2,
+      "velocity": 0.76
+    },
+    {
+      "beat": 96.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 96.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 96.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 96.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 97.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 97.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 97.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 98.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 98.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 98.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 98.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 99.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 99.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 99.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 100.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 100.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 100.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 100.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 101.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 101.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 101.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 102.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 102.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 102.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 102.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 103.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 103.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 103.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 103.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 104.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 104.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 104.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 104.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 105.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 105.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 105.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 106.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 106.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 106.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 106.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 107.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 107.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 107.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 108.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 108.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 108.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 108.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 109.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 109.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 109.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 110.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 110.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 110.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 110.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 111.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 111.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 111.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 111.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 112.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 112.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 112.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 112.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 113.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 113.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 113.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 114.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 114.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 114.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 114.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 115.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 115.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 115.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 116.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 116.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 116.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 116.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 117.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 117.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 117.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 118.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 118.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 118.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 118.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 119.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 119.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 119.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 119.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 120.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 120.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 120.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 120.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 121.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 121.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 121.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 122.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 122.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 122.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 122.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 123.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 123.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 123.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 124.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 124.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 124.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 124.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 124.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 124.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 125.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 125.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 125.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 125.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 125.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 125.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 126.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 126.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 126.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 126.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 126.5,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 126.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 127.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 127.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 127.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 127.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 127.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 128.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 128.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 128.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 129.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 129.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 129.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 129.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 130.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 130.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 130.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 130.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 131.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 131.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 131.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 132.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 132.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 132.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 133.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 133.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 133.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 133.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 134.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 134.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 134.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 134.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 135.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 135.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 135.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 136.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 136.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 136.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 137.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 137.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 137.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 137.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 138.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 138.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 138.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 138.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 139.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 139.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 139.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 140.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 140.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 140.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 141.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 141.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 141.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 141.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 142.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 142.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 142.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 142.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 143.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 143.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 143.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 144.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 144.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 144.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 145.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 145.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 145.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 145.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 146.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 146.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 146.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 146.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 147.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 147.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 147.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 148.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 148.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 148.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 149.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 149.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 149.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 149.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 150.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 150.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 150.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 150.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 151.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 151.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 151.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 152.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 152.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 152.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 153.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 153.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 153.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 153.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 154.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 154.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 154.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 154.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 155.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 155.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 155.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 156.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 156.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 156.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 157.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 157.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 157.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 157.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 158.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 158.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 158.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 158.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 159.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 159.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 159.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 160.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 160.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 160.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 161.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 161.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 161.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 161.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 162.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 162.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 162.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 162.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 163.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 163.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 163.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 164.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 164.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 164.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 165.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 165.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 165.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 165.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 166.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 166.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 166.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 166.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 167.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 167.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 167.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 168.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 168.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 168.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 169.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 169.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 169.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 169.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 170.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 170.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 170.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 170.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 171.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 171.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 171.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 172.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 172.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 172.75,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 173.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 173.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 173.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 173.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 174.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 174.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 174.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 174.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 175.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 175.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 175.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 176.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 176.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 176.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 177.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 177.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 177.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 177.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 178.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 178.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 178.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 179.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 179.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 180.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 180.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 180.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 181.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 181.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 181.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 181.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 182.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 182.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 182.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 182.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 182.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 183.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 183.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 183.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 183.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 183.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 184.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 184.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 184.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 185.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 185.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 185.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 185.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 186.0,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 186.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 186.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 187.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 187.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 188.0,
+      "pad": 0,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 188.0,
+      "pad": 9,
+      "velocity": 0.79,
+      "accent": true
+    },
+    {
+      "beat": 188.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 189.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 189.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 189.5,
+      "pad": 0,
+      "velocity": 0.79
+    },
+    {
+      "beat": 189.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 190.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 190.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 190.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 190.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 190.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 191.0,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 191.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 191.25,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 191.5,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 191.75,
+      "pad": 1,
+      "velocity": 0.79
+    },
+    {
+      "beat": 192.0,
+      "pad": 0,
+      "velocity": 0.98,
+      "accent": true
+    },
+    {
+      "beat": 192.0,
+      "pad": 3,
+      "velocity": 0.79
+    },
+    {
+      "beat": 192.0,
+      "pad": 9,
+      "velocity": 0.98,
+      "accent": true
+    }
+  ],
+  "backing": [
+    {
+      "beat": 0.0,
+      "duration": 0.75,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 0.75,
+      "duration": 0.25,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 1.0,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 1.5,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 1.75,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 2.0,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 2.25,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 3.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        46,
+        53
+      ]
+    },
+    {
+      "beat": 3.25,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.67,
+      "midiNote": 64
+    },
+    {
+      "beat": 3.75,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        46,
+        53
+      ]
+    },
+    {
+      "beat": 4.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        43,
+        50
+      ]
+    },
+    {
+      "beat": 4.75,
+      "duration": 0.75,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 5.5,
+      "duration": 0.25,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 5.75,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 6.25,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 6.5,
+      "duration": 1.0,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 7.5,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 7.5,
+      "duration": 0.81,
+      "instrument": "pluck",
+      "velocity": 0.67,
+      "midiNote": 64
+    },
+    {
+      "beat": 7.75,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 8.75,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        49,
+        56
+      ]
+    },
+    {
+      "beat": 8.75,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.67,
+      "midiNote": 64
+    },
+    {
+      "beat": 9.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        49,
+        56
+      ]
+    },
+    {
+      "beat": 9.75,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        48,
+        55
+      ]
+    },
+    {
+      "beat": 10.25,
+      "duration": 0.75,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 11.0,
+      "duration": 0.25,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 11.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 11.75,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 12.0,
+      "duration": 1.0,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 13.0,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        41,
+        48
+      ]
+    },
+    {
+      "beat": 13.0,
+      "duration": 0.8,
+      "instrument": "pluck",
+      "velocity": 0.67,
+      "midiNote": 64
+    },
+    {
+      "beat": 13.25,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "midiNote": 48
+    },
+    {
+      "beat": 14.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        46,
+        53
+      ]
+    },
+    {
+      "beat": 14.25,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.67,
+      "midiNote": 64
+    },
+    {
+      "beat": 14.75,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        46,
+        53
+      ]
+    },
+    {
+      "beat": 15.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 15.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        43,
+        50
+      ]
+    },
+    {
+      "beat": 15.75,
+      "duration": 0.75,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 16.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 16.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 16.5,
+      "duration": 0.25,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 16.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 16.75,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 16.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 17.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 17.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 17.25,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 17.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 17.5,
+      "duration": 1.0,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 17.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 17.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 18.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 18.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 18.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 18.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 18.5,
+      "duration": 0.18,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        44,
+        51
+      ]
+    },
+    {
+      "beat": 18.5,
+      "duration": 0.81,
+      "instrument": "pluck",
+      "velocity": 0.67,
+      "midiNote": 64
+    },
+    {
+      "beat": 18.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 19.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 19.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 19.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 19.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 19.75,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        49,
+        56
+      ]
+    },
+    {
+      "beat": 20.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 20.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 20.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        49,
+        56
+      ]
+    },
+    {
+      "beat": 20.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 20.75,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        48,
+        55
+      ]
+    },
+    {
+      "beat": 20.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 21.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 21.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 21.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 21.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 21.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 22.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 22.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 22.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 22.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 22.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 23.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 23.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 23.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 23.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 24.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 24.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 24.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 24.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 25.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 25.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 25.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 25.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 25.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 26.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 26.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 26.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 26.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 26.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 27.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 27.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 27.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 27.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 28.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 28.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 28.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 28.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 29.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 29.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 29.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 29.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 29.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 30.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 30.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 30.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 30.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 30.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 31.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 31.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 31.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 31.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 32.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 32.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 32.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 32.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 33.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 33.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 33.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 33.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 33.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 34.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 34.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 34.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 34.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 34.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 35.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 35.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 35.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 35.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 36.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 36.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 36.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 36.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 37.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 37.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 37.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 37.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 37.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 38.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 38.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 38.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 38.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 38.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 39.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 39.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 39.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 39.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 40.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 40.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 40.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 40.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 41.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 41.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 41.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 41.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 41.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 42.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 42.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 42.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 42.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 42.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 43.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 43.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 43.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 43.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 44.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 44.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 44.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 44.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 45.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 45.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 45.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 45.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 45.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 46.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 46.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 46.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 46.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 46.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 47.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 47.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 47.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 47.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 48.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 48.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 49.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 49.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 50.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 50.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 51.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 51.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 52.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 52.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 53.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 53.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 54.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 54.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        48,
+        72
+      ]
+    },
+    {
+      "beat": 54.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 54.75,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        53,
+        77
+      ]
+    },
+    {
+      "beat": 55.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 55.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 56.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 56.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 57.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 57.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 58.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 58.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 59.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 59.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 60.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 60.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 61.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 61.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 62.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 62.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        48,
+        72
+      ]
+    },
+    {
+      "beat": 62.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 62.75,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        53,
+        77
+      ]
+    },
+    {
+      "beat": 63.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 63.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 64.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 64.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 65.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 65.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 65.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 65.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 63
+    },
+    {
+      "beat": 66.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 66.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 66.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 65
+    },
+    {
+      "beat": 67.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 67.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 67.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 68.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 68.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 69.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 69.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 63
+    },
+    {
+      "beat": 69.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 69.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 65
+    },
+    {
+      "beat": 70.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 70.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        48,
+        72
+      ]
+    },
+    {
+      "beat": 70.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 70.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 63
+    },
+    {
+      "beat": 70.75,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        53,
+        77
+      ]
+    },
+    {
+      "beat": 71.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 71.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 71.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 71.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 72.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 72.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 73.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 73.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 73.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 73.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 74.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 74.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 74.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 58
+    },
+    {
+      "beat": 75.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 75.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 75.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 76.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 76.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 77.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 77.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 58
+    },
+    {
+      "beat": 77.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 77.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 78.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 78.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        48,
+        72
+      ]
+    },
+    {
+      "beat": 78.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 78.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 58
+    },
+    {
+      "beat": 78.75,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        53,
+        77
+      ]
+    },
+    {
+      "beat": 79.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 79.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 79.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 79.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 80.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 80.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 81.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 81.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 81.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 81.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 63
+    },
+    {
+      "beat": 82.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 82.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 82.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 65
+    },
+    {
+      "beat": 83.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 83.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 83.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 84.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 84.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 85.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 85.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 63
+    },
+    {
+      "beat": 85.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 85.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 65
+    },
+    {
+      "beat": 86.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 86.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        48,
+        72
+      ]
+    },
+    {
+      "beat": 86.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 86.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 63
+    },
+    {
+      "beat": 86.75,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        53,
+        77
+      ]
+    },
+    {
+      "beat": 87.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 87.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 87.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 87.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 88.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 88.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 89.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 89.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 89.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 89.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 90.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 90.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 90.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 58
+    },
+    {
+      "beat": 91.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 91.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 91.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 92.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 92.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 93.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 93.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 58
+    },
+    {
+      "beat": 93.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 93.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 94.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 94.25,
+      "duration": 0.5,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        48,
+        72
+      ]
+    },
+    {
+      "beat": 94.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 94.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 58
+    },
+    {
+      "beat": 94.75,
+      "duration": 3.8,
+      "instrument": "pluck",
+      "velocity": 0.52,
+      "notes": [
+        53,
+        77
+      ]
+    },
+    {
+      "beat": 95.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 95.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 95.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 95.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 96.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 96.0,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 53
+    },
+    {
+      "beat": 96.0,
+      "duration": 1.01,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 96.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 97.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 97.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 97.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 97.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 97.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 98.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 98.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 98.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 99.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 99.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 99.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 99.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 99.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 100.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 100.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 100.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 101.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 101.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 101.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 101.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 101.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 102.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 102.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 102.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 102.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 103.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 103.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 103.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 103.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 103.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 104.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 104.0,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 53
+    },
+    {
+      "beat": 104.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 104.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 105.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 105.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 105.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 105.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 105.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 106.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 106.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 106.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 107.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 107.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 107.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 107.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 107.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 108.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 108.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 108.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 109.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 109.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 109.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 109.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 109.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 110.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 110.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 110.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 110.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 111.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 111.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 111.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 111.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 111.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 112.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 112.0,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 53
+    },
+    {
+      "beat": 112.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 112.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 113.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 113.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 113.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 113.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 113.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 114.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 114.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 114.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 115.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 115.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 115.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 115.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 115.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 116.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 116.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 116.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 117.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 117.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 117.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 117.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 117.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 118.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 118.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 118.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 118.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 119.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 119.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 119.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 119.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 119.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 120.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 120.0,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 53
+    },
+    {
+      "beat": 120.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 120.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 121.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 121.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 121.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 121.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 121.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 122.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 122.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 122.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 123.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 123.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 123.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 123.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 123.5,
+      "duration": 1.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 124.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 124.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 124.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 125.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 125.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 56
+    },
+    {
+      "beat": 125.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 65
+    },
+    {
+      "beat": 125.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 125.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 55
+    },
+    {
+      "beat": 126.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 126.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "midiNote": 60
+    },
+    {
+      "beat": 126.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 126.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 127.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 127.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 67
+    },
+    {
+      "beat": 127.0,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 127.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 127.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 67
+    },
+    {
+      "beat": 128.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 128.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 128.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 65
+    },
+    {
+      "beat": 128.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 128.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 129.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 129.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 129.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 129.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 129.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 130.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 130.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 130.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 130.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 130.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 130.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 131.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 131.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 131.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 131.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 131.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 131.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 132.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 132.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 132.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 132.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 132.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 133.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 133.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 133.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 133.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 133.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 134.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 134.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 134.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 134.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 134.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 134.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 135.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 135.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 135.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 135.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 135.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 135.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 136.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 136.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 136.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 136.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 136.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 137.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 137.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 137.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 137.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 137.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 138.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 138.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 138.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 138.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 138.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 138.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 139.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 139.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 139.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 139.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 139.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 139.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 140.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 140.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 140.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 140.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 140.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 141.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 141.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 141.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 141.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 141.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 142.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 142.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 142.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 142.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 142.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 142.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 143.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 143.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 67
+    },
+    {
+      "beat": 143.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 143.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 143.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 67
+    },
+    {
+      "beat": 143.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 144.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 144.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 144.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 65
+    },
+    {
+      "beat": 144.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 144.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 145.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 145.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 145.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 145.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 145.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 146.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 146.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 146.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 146.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 146.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 146.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 147.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 147.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 147.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 147.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 147.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 147.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 148.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 148.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 148.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 148.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 148.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 149.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 149.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 149.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 149.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 149.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 150.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 150.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 150.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 150.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 150.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 150.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 151.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 151.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 151.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 151.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 151.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 151.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 152.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 152.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 152.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 152.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 152.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 153.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 153.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 153.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 153.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 153.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 154.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 154.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 154.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 154.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 154.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 154.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 155.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 155.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 155.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 155.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 155.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 155.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 156.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 156.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 156.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 156.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 156.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 157.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 157.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 157.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 157.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 157.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 158.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 158.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 158.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 158.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 158.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 158.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 159.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 159.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 67
+    },
+    {
+      "beat": 159.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 159.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 159.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 67
+    },
+    {
+      "beat": 159.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 160.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 160.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 160.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 65
+    },
+    {
+      "beat": 160.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 160.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 161.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 161.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 161.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 161.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 161.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 162.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 162.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 162.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 162.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 162.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 162.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 163.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 163.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 163.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 163.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 163.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 163.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 164.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 164.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 164.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 164.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 164.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 165.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 165.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 165.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 165.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 165.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 166.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 166.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 166.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 166.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 166.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 166.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 167.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 167.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 167.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 167.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 167.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 61
+    },
+    {
+      "beat": 167.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 168.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 168.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 168.5,
+      "duration": 2.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 60
+    },
+    {
+      "beat": 168.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 168.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 169.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 169.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 169.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 169.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 169.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 170.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 170.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 170.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 170.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 170.5,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 170.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 171.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 171.0,
+      "duration": 0.5,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 171.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 171.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 31
+    },
+    {
+      "beat": 171.5,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 70
+    },
+    {
+      "beat": 171.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        43,
+        50,
+        55
+      ]
+    },
+    {
+      "beat": 172.0,
+      "duration": 0.75,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 172.0,
+      "duration": 0.75,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 172.5,
+      "duration": 3.8,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 68
+    },
+    {
+      "beat": 172.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 172.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 173.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 173.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 173.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 173.5,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 173.75,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 174.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 174.0,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 174.25,
+      "duration": 0.18,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 174.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 174.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 175.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 175.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 175.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 36
+    },
+    {
+      "beat": 175.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        48,
+        55,
+        60
+      ]
+    },
+    {
+      "beat": 176.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 176.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 176.5,
+      "duration": 1.0,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 176.5,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 177.5,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 177.5,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 177.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 177.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 178.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 30
+    },
+    {
+      "beat": 178.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        42,
+        49,
+        54
+      ]
+    },
+    {
+      "beat": 178.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 30
+    },
+    {
+      "beat": 178.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        42,
+        49,
+        54
+      ]
+    },
+    {
+      "beat": 179.0,
+      "duration": 1.0,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 179.0,
+      "duration": 1.0,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 73
+    },
+    {
+      "beat": 179.0,
+      "duration": 0.74,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 180.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 180.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 180.5,
+      "duration": 1.0,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 180.5,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 181.5,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 181.5,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 181.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 181.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 182.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 182.0,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 182.25,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 182.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 182.5,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 182.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 183.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 183.0,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 183.25,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 183.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 30
+    },
+    {
+      "beat": 183.5,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        42,
+        49,
+        54
+      ]
+    },
+    {
+      "beat": 183.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        42,
+        49,
+        54
+      ]
+    },
+    {
+      "beat": 184.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 184.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 184.5,
+      "duration": 1.0,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 184.5,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 185.5,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 185.5,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 185.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 185.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 186.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 30
+    },
+    {
+      "beat": 186.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        42,
+        49,
+        54
+      ]
+    },
+    {
+      "beat": 186.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 30
+    },
+    {
+      "beat": 186.5,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        42,
+        49,
+        54
+      ]
+    },
+    {
+      "beat": 187.0,
+      "duration": 1.0,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 37
+    },
+    {
+      "beat": 187.0,
+      "duration": 1.01,
+      "instrument": "epiano",
+      "velocity": 0.49,
+      "midiNote": 73
+    },
+    {
+      "beat": 187.0,
+      "duration": 0.78,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        49,
+        56,
+        61
+      ]
+    },
+    {
+      "beat": 188.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 188.0,
+      "duration": 0.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 188.5,
+      "duration": 1.0,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 188.5,
+      "duration": 1.0,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 189.5,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 189.5,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 189.75,
+      "duration": 0.25,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 29
+    },
+    {
+      "beat": 189.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    },
+    {
+      "beat": 190.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 190.0,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 190.25,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 190.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 34
+    },
+    {
+      "beat": 190.5,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 190.75,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "beat": 191.0,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 32
+    },
+    {
+      "beat": 191.0,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 191.25,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        44,
+        51,
+        56
+      ]
+    },
+    {
+      "beat": 191.5,
+      "duration": 0.5,
+      "instrument": "bass",
+      "velocity": 0.65,
+      "midiNote": 30
+    },
+    {
+      "beat": 191.5,
+      "duration": 0.25,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        42,
+        49,
+        54
+      ]
+    },
+    {
+      "beat": 191.75,
+      "duration": 0.26,
+      "instrument": "rock_guitar",
+      "velocity": 0.54,
+      "notes": [
+        42,
+        49,
+        54
+      ]
+    },
+    {
+      "beat": 192.0,
+      "duration": 3.5,
+      "instrument": "bass",
+      "velocity": 0.84,
+      "midiNote": 29
+    },
+    {
+      "beat": 192.0,
+      "duration": 3.5,
+      "instrument": "rock_guitar",
+      "velocity": 0.76,
+      "notes": [
+        41,
+        48,
+        53
+      ]
+    }
+  ]
+}
